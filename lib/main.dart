@@ -81,12 +81,13 @@ class HomeScreen extends StatelessWidget {
                   child: Container(
                     padding: EdgeInsets.all(8),
                     decoration: BoxDecoration(
-                      color: Colors.white,
+                      color: Colors.transparent,
                       shape: BoxShape.circle,
+                      border: Border.all(color: Colors.white, width: 1.5),
                     ),
                     child: Icon(
                       Icons.favorite_border,
-                      color: Colors.red,
+                      color: const Color(0xFFF44336),
                       size: 20,
                     ),
                   ),
